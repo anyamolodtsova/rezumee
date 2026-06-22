@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Специалист по тестированию</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: 1px solid #e0e0e0;
+        }
+
+        .header {
+            padding: 50px 60px;
+            border-bottom: 2px solid #333;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .photo {
+            width: 140px;
+            height: 140px;
+            border: 2px solid #333;
+            background: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-info {
+            flex: 1;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1a1a1a;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .position {
+            font-size: 16px;
+            color: #555;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .contact-item {
+            color: #444;
+        }
+
+        .contact-label {
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        .content {
+            padding: 40px 60px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #333;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .section p {
+            font-size: 15px;
+            color: #333;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #555;
+        }
+
+        .experience-header {
+            margin-bottom: 10px;
+        }
+
+        .company {
+            font-size: 17px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-bottom: 4px;
+        }
+
+        .period {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .position-type {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .responsibilities {
+            list-style: none;
+            padding: 0;
+        }
+
+        .responsibilities li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .responsibilities li:before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: #555;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            columns: 2;
+            column-gap: 40px;
+        }
+
+        .skills-list li {
+            padding: 4px 0;
+            padding-left: 20px;
+            position: relative;
+            font-size: 14px;
+            color: #444;
+            break-inside: avoid;
+        }
+
+        .skills-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .qualities-list {
+            list-style: none;
+            padding: 0;
+            columns: 2;
+            column-gap: 40px;
+        }
+
+        .qualities-list li {
+            padding: 4px 0;
+            padding-left: 20px;
+            position: relative;
+            font-size: 14px;
+            color: #444;
+            break-inside: avoid;
+        }
+
+        .qualities-list li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .additional-info {
+            font-size: 14px;
+            color: #444;
+        }
+
+        .additional-info p {
+            margin-bottom: 8px;
+        }
+
+        .additional-info strong {
+            color: #1a1a1a;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            .header {
+                padding: 30px;
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .name {
+                font-size: 24px;
+            }
+
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+
+            .content {
+                padding: 30px;
+            }
+
+            .skills-list,
+            .qualities-list {
+                columns: 1;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                border: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="photo">
+                <img src="rezume.jpg" alt="Фото">
+            </div>
+            <div class="header-info">
+                <div class="name">Молодцова Анна Сергеевна</div>
+                <div class="position">Специалист по тестированию в области информационных технологий</div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Телефон:</span> +7 921 236 02 42
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email:</span> anya.molodtsova.07@mail.ru
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Возраст:</span> 19 лет
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Искомая должность</h2>
+                <p>Специалист по тестированию в области информационных технологий</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Опыт работы</h2>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div class="company">ООО "Акатан"</div>
+                        <div class="period">20.10.2025 — 05.12.2025</div>
+                    </div>
+                    <div class="position-type">Производственная практика</div>
+                    <ul class="responsibilities">
+                        <li>Проведение функционального тестирования веб-приложений</li>
+                        <li>Составление тест-кейсов и чек-листов для проверки функциональности системы</li>
+                        <li>Написание документации по результатам тестирования</li>
+                        <li>Тестирование API с использованием Postman</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div class="company">АО "Эволента"</div>
+                        <div class="period">13.04.2026 — 29.05.2026</div>
+                    </div>
+                    <div class="position-type">Производственная практика</div>
+                    <ul class="responsibilities">
+                        <li>Автоматизированное тестирование с использованием Selenium WebDriver</li>
+                        <li>Разработка и поддержка автотестов на Python/Java</li>
+                        <li>Проведение нагрузочного тестирования с помощью JMeter</li>
+                        <li>Работа с системами контроля версий Git</li>
+                        <li>Составление отчетов о качестве программного обеспечения</li>
+                        <li>Взаимодействие с командой разработки для быстрого устранения багов</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Профессиональные навыки</h2>
+                <ul class="skills-list">
+                    <li>Ручное тестирование</li>
+                    <li>Selenium WebDriver</li>
+                    <li>Postman / API testing</li>
+                    <li>Test Cases / Checklists</li>
+                    <li>SQL</li>
+                    <li>Git</li>
+                    <li>HTML / CSS</li>
+                    <li>Python / Java</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Образование</h2>
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <div class="company">АПОУ ВО "Вологодский колледж связи и информационных технологий"</div>
+                        <div class="period">Окончание: 2027</div>
+                    </div>
+                    <p>Специалист по тестированию в области информационных технологий</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Личные качества</h2>
+                <ul class="qualities-list">
+                    <li>Внимательность к деталям</li>
+                    <li>Усидчивость и терпение</li>
+                    <li>Быстрая обучаемость</li>
+                    <li>Дисциплинированность</li>
+                    <li>Умение работать в команде</li>
+                    <li>Инициативность</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Дополнительная информация</h2>
+                <div class="additional-info">
+                    <p><strong>Водительские права:</strong> Категория B</p>
+                    <p><strong>Готовность к командировкам:</strong> Готова к командировкам</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
